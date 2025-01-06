@@ -1,9 +1,41 @@
-* Background
-  * History
-+ Optical Design
-- Excitation
-*** Detection
+Background
+* [History]()
+* [Optical Design]()
+  * [Excitation]()
+  * [Detection]()
+
+Preparation 
+* [Parts list]()
+* [Custom Parts]()
+* [Electronics and Control]()
 * [Custom Cables](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
+
+Building
+* [Tools]()
+* [First steps]()
+* [Setting dowel pins]()
+* [Mounting objective and camera]()
+* [Imaging chamber]()
+* [Illumination path]()
+* [Stages]()
+* [Filter wheel]()
+* [Laser combiner]()
+* Final set up
+  * [Instrument rack]()
+
+Alignment
+* [Laser combiner]()
+* [Illumination path]()
+* [Illumination subassembly]()
+* [Detection path]()
+* [Final alignment and troubleshooting]()
+
+Software
+
+
+
+
+
 
 
 
