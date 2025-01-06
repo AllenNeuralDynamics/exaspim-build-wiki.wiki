@@ -1,5 +1,5 @@
 * Background
-+ History
+  * History
 + Optical Design
 - Excitation
 *** Detection
