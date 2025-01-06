@@ -1,8 +1,7 @@
 * Background
-* t
-** History
-** Optical Design
-*** Excitation
++ History
++ Optical Design
+- Excitation
 *** Detection
 * [Custom Cables](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
 
