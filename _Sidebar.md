@@ -4,7 +4,7 @@ Background
   * [Excitation]()
   * [Detection]()
 
-Preparation 
+Preparation
 * [Parts list]()
 * [Custom Parts]()
 * [Electronics and Control]()
@@ -31,6 +31,8 @@ Alignment
 * [Final alignment and troubleshooting]()
 
 Software
+
+Acquisition
 
 
 
