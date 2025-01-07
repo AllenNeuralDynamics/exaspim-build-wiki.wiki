@@ -12,23 +12,23 @@ Preparation
 
 Building
 * [Tools*]()
-* [First steps]()
+* [First steps*]()
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
-* [Mounting objective and camera]()
-* [Imaging chamber]()
-* [Illumination path]()
-* [Stages]()
-* [Filter wheel]()
-* [Laser combiner]()
+* [Installing imaging path](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Installing-Imaging-Path)
+* [Imaging chamber*]()
+* [Illumination path*]()
+* [Stages*]()
+* [Filter wheel*]()
+* [Laser combiner*]()
 * Final set up
-  * [Instrument rack]()
+  * [Instrument rack*]()
 
 Alignment
-* [Laser combiner]()
-* [Illumination path]()
-* [Illumination subassembly]()
-* [Detection path]()
-* [Final alignment and troubleshooting]()
+* [Laser combiner*]()
+* [Illumination path*]()
+* [Illumination subassembly*]()
+* [Detection path*]()
+* [Final alignment and troubleshooting*]()
 
 Software
 
