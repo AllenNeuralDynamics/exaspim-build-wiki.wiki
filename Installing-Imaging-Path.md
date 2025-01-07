@@ -16,8 +16,7 @@ The support block supports and straightens the back edge of the linear guide, an
 ## Cleaning and mounting linear guides
 1. The linear guides come with a large amount of shipping oil in the bag that needs to be cleaned off thoroughly, especially in the bearings. You can wipe them off as much as possible and then rinse with ~100% isopropanol until all oil is gone
 2. Put some grease along all of the edges of the linear guides that will be flush with other metal to prevent rusting
-3. Mount one side of the each roller guide to the two sides of the camera mounting plate using SHCS M5x16mm *(90348A021)*, making sure to firmly push the roller guide into the camera mounting plate while tightening the screws
-4. 
+3. Mount one side of the each roller guide to the two sides of the camera mounting plate using SHCS M5x16mm *(90348A021)*. **Tighten the screws until they are barely snug, you will tighten them from the bottom of the baseplate later** *(Need to figure out why we have to tighten them later)*
 
 (have image)
 
@@ -29,7 +28,9 @@ The support block supports and straightens the back edge of the linear guide, an
 7. Firmly push the outer roller guide against the support block, and screw it tightly to the baseplate with SHCS M5x16mm *(90348A021)*
 8. For the roller guide close to the clamp block, screw it until it is just barely snug with the baseplate
 9. Then tighten the set screws in the clamp block using a torque screwdriver until the set screws are all at (*need specific torque)
-10. Finally, tighten the SHCS M5x16mm screws
+10. Tighten the SHCS M5x16mm screws
+
+*(Tighten screws from bottom of baseplate/mounting baseplate?)*
 
 ## Camera Stage
 1. Mount both camera stage mounting blocks using SHCS M6x16mm *(90348A027)*
