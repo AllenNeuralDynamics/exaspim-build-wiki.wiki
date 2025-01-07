@@ -13,7 +13,7 @@ Preparation
 Building
 * [Tools]()
 * [First steps]()
-* [Setting dowel pins]()
+* [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
 * [Mounting objective and camera]()
 * [Imaging chamber]()
 * [Illumination path]()
