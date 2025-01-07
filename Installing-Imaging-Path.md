@@ -1,0 +1,35 @@
+This section will walk through how to build the detection path hardware, including the linear guides, stage, objective and camera.
+
+# Installing Linear Guides
+The objective is designed in a way that allows it to image through ~35mm of water, but the exact distance from the imaging chamber needs to be fine-tuned, and imaging through a liquid medium with a different refractive index would require also the objective to be moved further or closer to the chamber. The linear guides are sturdy enough to allow the heavy camera and objective to move back and forth smoothly when pushed by a small stage. 
+
+## Mounting and preparing the clamp and support blocks
+The support block supports and straightens the back edge of the linear guide, and the clamp block adjusts the 
+1. Place the support block in the cutout section of the baseplate to the left(if looking from the front of the microscope)
+2. Place the clamp block in the opposite side cutout
+3. Place SHCS M5x22mm *(90348A022)* into all of the vertical holes in the blocks and **tighten them to the baseplate until the screw caps just barely touch the surface of the blocks**
+4. Also thread in the M5x12mm flat tip set screws into all of the horizontal holes on the clamp block
+5. Place the camera mounting plate upside-down between the two blocks along with another flat piece of metal that can fill the rest of the gap (such as an extra support or clamp block)...
+
+(have image)
+(*need to determine a simpler method for pushing the blocks to the edge)
+
+## Cleaning and mounting linear guides
+1. The linear guides come with a large amount of shipping oil in the bag that needs to be cleaned off thoroughly, especially in the bearings. You can wipe them off as much as possible and then rinse with ~100% isopropanol until all oil is gone
+2. Put some grease along all of the edges of the linear guides that will be flush with other metal to prevent rusting
+3. Mount one side of the each roller guide to the two sides of the camera mounting plate using SHCS M5x16mm *(90348A021)*, making sure to firmly push the roller guide into the camera mounting plate while tightening the screws
+4. 
+
+(have image)
+5. Apply grease liberally to the v-groove of all the roller guides and assemble them together so the roller cage and bearings are in the middle of both sets. Slide them back and fourth and make sure grease gets to every edge of the guides
+
+(need image)
+6. While holding the guides together, lower them into the space between the blocks
+7. Firmly push the outer roller guide against the support block, and screw it tightly to the baseplate with SHCS M5x16mm *(90348A021)*
+8. For the roller guide close to the clamp block, screw it until it is just barely snug with the baseplate
+9. Then tighten the set screws in the clamp block using a torque screwdriver until the set screws are all at (*need specific torque)
+10. Finally, tighten the SHCS M5x16mm screws
+
+## Camera Stage
+1.
+
