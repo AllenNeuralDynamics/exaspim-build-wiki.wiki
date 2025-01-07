@@ -1,16 +1,16 @@
-Background
+### Background
 * [History*]()
 * [Optical Design*]()
   * [Excitation*]()
   * [Detection*]()
 
-Preparation
+### Preparation
 * [Parts list*]()
 * [Custom Parts*]()
 * [Electronics and Control*]()
 * [Custom Cables*](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
 
-Building
+### Building
 * [Tools*]()
 * [First steps*]()
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
@@ -23,16 +23,16 @@ Building
 * Final set up
   * [Instrument rack*]()
 
-Alignment
+### Alignment
 * [Laser combiner*]()
 * [Illumination path*]()
 * [Illumination subassembly*]()
 * [Detection path*]()
 * [Final alignment and troubleshooting*]()
 
-Software
+### Software
 
-Acquisition
+### Acquisition
 
 
 
