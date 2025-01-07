@@ -11,8 +11,7 @@ The support block supports and straightens the back edge of the linear guide, an
 4. Also thread in the M5x12mm flat tip set screws into all of the horizontal holes on the clamp block
 5. Place the camera mounting plate upside-down between the two blocks along with another flat piece of metal that can fill the rest of the gap (such as an extra support or clamp block)...
 
-(have image)
-(*need to determine a simpler method for pushing the blocks to the edge)
+(have image) (*need to determine a simpler method for pushing the blocks to the edge)
 
 ## Cleaning and mounting linear guides
 1. The linear guides come with a large amount of shipping oil in the bag that needs to be cleaned off thoroughly, especially in the bearings. You can wipe them off as much as possible and then rinse with ~100% isopropanol until all oil is gone
@@ -21,9 +20,11 @@ The support block supports and straightens the back edge of the linear guide, an
 4. 
 
 (have image)
+
 5. Apply grease liberally to the v-groove of all the roller guides and assemble them together so the roller cage and bearings are in the middle of both sets. Slide them back and fourth and make sure grease gets to every edge of the guides
 
 (need image)
+
 6. While holding the guides together, lower them into the space between the blocks
 7. Firmly push the outer roller guide against the support block, and screw it tightly to the baseplate with SHCS M5x16mm *(90348A021)*
 8. For the roller guide close to the clamp block, screw it until it is just barely snug with the baseplate
@@ -31,5 +32,18 @@ The support block supports and straightens the back edge of the linear guide, an
 10. Finally, tighten the SHCS M5x16mm screws
 
 ## Camera Stage
-1.
+1. Mount both camera stage mounting blocks using SHCS M6x16mm *(90348A027)*
+2. Place the stage *(ASI LS-50-AMCRL:1)* between the two blocks and push it firmly against the mounting block that has the locating pins before tightening the horizontal SHCS M6x16mm screws to mount the stage to the blocks 
+3. Mount the aluminum connecting rod to both the camera mounting plate and the stage using flat head M6x12mm screws *(91698A647)*, and the small spacer for the stage end. (The connecting rod has thin sections that allow some bending of the rod in case the travel direction of the stage and the linear guides is slightly misaligned)
+
+(need image)
+
+4. Now carefully mount the camera and objective assembly onto the camera mounting plate with SHCS M5x12mm *(90348A019)*
+
+(need image)
+
+### Camera fan
+The prototype ExA-SPIM had too much vibration from the fan being attached directly to the camera, so this version has a rubber pipe bellow attached to the fan which is mounted on the stage.
+
+
 
