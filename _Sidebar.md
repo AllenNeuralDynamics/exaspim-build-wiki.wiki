@@ -5,13 +5,13 @@ Background
   * [Detection*]()
 
 Preparation
-* [Parts list]()
-* [Custom Parts]()
-* [Electronics and Control]()
-* [Custom Cables](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
+* [Parts list*]()
+* [Custom Parts*]()
+* [Electronics and Control*]()
+* [Custom Cables*](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
 
 Building
-* [Tools]()
+* [Tools*]()
 * [First steps]()
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
 * [Mounting objective and camera]()
