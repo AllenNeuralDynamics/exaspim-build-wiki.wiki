@@ -14,7 +14,7 @@
 * [Tools*]()
 * [First steps*]()
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
-* [Installing detection path](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Installing-Imaging-Path)
+* [Installing detection path](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Installing-Detection-Path)
 * [Sample chamber*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Sample-Chamber)
 * [Illumination path*]()
 * [Stages*]()
