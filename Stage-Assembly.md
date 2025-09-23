@@ -1,0 +1,1 @@
+This section will discuss how to assemble the X, Y, Z, and rotation stages
