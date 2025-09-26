@@ -19,7 +19,7 @@
 * [Illumination path*]()
 * [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
 * [Filter wheel*]()
-* [Laser combiner*]()
+* [Laser combiner*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
 * Final set up
   * [Instrument rack*]()
 
