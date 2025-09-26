@@ -13,6 +13,14 @@ Take the '0329_400-01 sample stage bridge bracket' and hold it between the two v
 
 At this point, all of the screws that were left barely snug on the vertical stages can be tightened all the way because the two vertical stages should now be very parallel and aligned to each other. 
 
-Place the Z stage (ASI LS-50-AMERL) %% single direction of travel with movement encoder and the control cable coming out the back %% centered on top of the bridge bracket with the control cable facing the back of the microscope. Line the second-from-the-back stage mounting holes up with the back holes of the bridge bracket and screw in two flathead M6 x 14mm screws until tight. Then screw in two sockethead M6 x 14mm screws in the front holes and tighten all the way.
+Place the Z stage (ASI LS-50-AMERL) %% single direction of travel with movement encoder and the control cable connector coming out the back %% centered on top of the bridge bracket with the control cable facing the back of the microscope. Line the second-from-the-back stage mounting holes up with the back holes of the bridge bracket and screw in two flathead M6 x 14mm screws until tight. Then screw in two sockethead M6 x 14mm screws in the front holes and tighten all the way.
 
 Next, place the '0329_400-05 sample stage angle bracket' on the front of the Z stage with the large flat face facing forward. Line up the four holes of the bracket with the front four M6 tapped mounting holes on the stage and screw in the two flathead M6 x 14mm screws until tight, followed by the two M6 x 14mm socket head cap screws. 
+
+Then, repeat the process with the LS-50-AMCRL X stage, first centering the stage on the angle bracket with the connector facing upwards, and then tightening the two flathead M6 x 14mm screws followed by the four M6 x 12mm socket head cap screws.
+
+Then, secure the '0329_400-06 sample stage rotation mtg bracket' to the front face of the X stage with the , first with two flathead M6 x 25mm, %% or 20mm? %% and then with two M6 x 25mm %% or 20mm? %% socket head cap screws.
+
+Take the 'ASI C60-3060-SRS rotation stage' and position it in the rotation mtg bracket with the connector facing the right and secure it in place with two M4 x 8mm cone-point set screws. The collet that comes with the stage needs to be replaced with one that can hold 1/2" posts. 
+
+The '0329-400-07 ample stage camble support bracket' can be constructed with cable holders and attached to the bottom of the Z stage with M6 x 12mm screws for cable management for the ASI stage control cables
