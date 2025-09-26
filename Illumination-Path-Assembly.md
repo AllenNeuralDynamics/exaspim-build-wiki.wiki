@@ -6,4 +6,6 @@ This section is pretty simple. The dowell pins should be pressed into the breadb
 
 2. Then the Thorlabs KCB1E with BBE1-E02 elliptical mirror can be attached to the ER2 + ER05 cage rods and secured to the illumination input mirror mount with 4-40 x 3/8" SHCS
 
-3. ''0329_220-03 beam expander clamp'
+3. Line the holes of the two '0329_220-03 beam expander clamps' up with the beam expander bases and loosely insert one M5 x 16mm flathead screw into each of the top holes. Then place the Thorlabs ZBE4A beam expander under the clamps and tighten both M5 x 16mm flathead screws into the clamps. Then insert a M5 x 10mm nylon tipped set screw into each clamp and tighten them against the beam expander until secure.
+
+4. For the illumination side switching module
