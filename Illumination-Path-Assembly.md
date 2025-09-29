@@ -9,3 +9,9 @@ This section is pretty simple. The dowell pins should be pressed into the breadb
 3. Line the holes of the two '0329_220-03 beam expander clamps' up with the beam expander bases and loosely insert one M5 x 16mm flathead screw into each of the top holes. Then place the Thorlabs ZBE4A beam expander under the clamps and tighten both M5 x 16mm flathead screws into the clamps. Then insert a M5 x 10mm nylon tipped set screw into each clamp and tighten them against the beam expander until secure.
 
 4. For the illumination side switching module
+
+
+## Illumination Subassembly 
+The entire illumination subassembly can be constructed on its own and then transfered onto the system
+
+1. 
