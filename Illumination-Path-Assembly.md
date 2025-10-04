@@ -9,6 +9,7 @@ This section is pretty simple. The dowell pins should be pressed into the breadb
 3. Line the holes of the two '0329_220-03 beam expander clamps' up with the beam expander bases and loosely insert one M5 x 16mm flathead screw into each of the top holes. Then place the Thorlabs ZBE4A beam expander under the clamps and tighten both M5 x 16mm flathead screws into the clamps. Then insert a M5 x 10mm nylon tipped set screw into each clamp and tighten them against the beam expander until secure.
 
 The illumination side switching module needs to be partially assembled before being mounted to the breadboard. 
+
 4. First Attach a Thorlabs KCB1EC elliptical mirror mount (with mirror mounted) to the top face of the 0329_220-5 plate with a 1/4-20 x 7/8" flathead screw. Push mirror mount against the front of the lip while tightening.
 
 5. Then attach the 0329_220-06 stage mount to the top of the plate, first tightening the two M6 x 16mm shoulder screws followed by the two M6 x 16mm SHCS.
