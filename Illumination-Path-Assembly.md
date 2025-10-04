@@ -8,8 +8,18 @@ This section is pretty simple. The dowell pins should be pressed into the breadb
 
 3. Line the holes of the two '0329_220-03 beam expander clamps' up with the beam expander bases and loosely insert one M5 x 16mm flathead screw into each of the top holes. Then place the Thorlabs ZBE4A beam expander under the clamps and tighten both M5 x 16mm flathead screws into the clamps. Then insert a M5 x 10mm nylon tipped set screw into each clamp and tighten them against the beam expander until secure.
 
-4. For the illumination side switching module
+The illumination side switching module needs to be partially assembled before being mounted to the breadboard. 
+4. First Attach a Thorlabs KCB1EC elliptical mirror mount (with mirror mounted) to the top face of the 0329_220-5 plate with a 1/4-20 x 7/8" flathead screw. Push mirror mount against the front of the lip while tightening.
 
+5. Then attach the 0329_220-06 stage mount to the top of the plate, first tightening the two M6 x 16mm shoulder screws followed by the two M6 x 16mm SHCS.
+
+6. Then mount the LS-50-AMERL stage with the connector facing down and the movable slide facing the center of the microscope using M6 x 16mm SHCS.
+
+7. Now mount the 0329_220-05 plate to the breadboard using 1/4-20 X 3/4" SHCS
+
+8. Take the 0329_220-07 mirror bracket and mount another KCB1E mirror mount to it using a 1/4-20 x 3/4" flathead screw while pushing it against the lip.
+
+9. Take the mirror bracket and line the four holes up with the hole pattern on the stage slide that is slightly left of center from your perspective. Tighten two M6 x 18mm flathead screws in the top holes followed by two M6 x 12mm SHCS.
 
 ## Illumination Subassembly 
 The entire illumination subassembly can be constructed on its own and then transfered onto the system
