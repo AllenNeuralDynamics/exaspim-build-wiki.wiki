@@ -49,6 +49,6 @@
 6. Then thread the windows in from the inside of the delrin chamber, and use an adjustable spanner wrench on the cutout slots to tighten them, being very careful not to touch or scratch the glass.
 ![ACCC5E91-A602-4B53-A610-E7CFA9181600_1_105_c](https://github.com/user-attachments/assets/34a780ab-f4ad-4721-ada7-6fd453753531)
 
-7. Place the assembled sample chamber on top of the assembled sample chamber mounting plate. Adjust the height of the bottom magnet in the mounting plate until it is just barely not touching the top magnet.
+7. Finally, place the assembled sample chamber on top of the assembled sample chamber mounting plate. Adjust the height of the bottom magnet in the mounting plate until it is just barely not touching the top magnet.
 ![3A407224-905B-4D18-87EA-C6EEDE56FB26_1_102_o](https://github.com/user-attachments/assets/72753c8f-fcce-46bf-a409-9015f9a281d8)
 
