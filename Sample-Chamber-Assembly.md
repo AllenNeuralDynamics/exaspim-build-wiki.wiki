@@ -1,17 +1,17 @@
 ## Sample Chamber Mounting Plate
-1. To glue the three 1/2" truncated balls *(BAL-TEC 500-TB)* to the plate, use a two part epoxy - after mixing apply a thin layer around the bottom edge of each hole in the sample chamber mounting plate and then firmly press the ball in. Set something heavy on top, balanced on all three balls and let sit over night
+1. Take the'0329_100-08 sample chamber mounting plate' and glue the three 1/2" truncated balls *(BAL-TEC 500-TB)* to the plate using a two part epoxy - after mixing, apply a thin layer of epoxy around the bottom edge of each hole in the sample chamber mounting plate and then firmly press the ball in. Set something heavy on top, balanced on all three balls, and let sit over night
 
-2. Thread one of the poles of the BAL-TEC 500-20-MG magnet into the central hole of the plate.
+2. Thread either the north or south poles of the BAL-TEC 500-20-MG magnet pair into the central hole of the plate.
 
-3. Attach the Thorlabs TR2 posts to the to the baseplate using 1/4"-20 x 3/4" set screws, and then mount the '0329_100-08 sample chamber mounting plate' to the posts using 8-32 x 5/8" SHCS while pushing the mounting plate towards the front of the scope.
+3. Attach the Thorlabs TR2 posts to the to the baseplate using 1/4"-20 x 3/4" set screws, and then mount the sample chamber mounting plate to the posts using 8-32 x 5/8" SHCS while pushing the mounting plate towards the front of the scope. After finishing, it should look like the image below.
 ![E2C4C37A-E5E7-46DD-99E5-40E9E789DAFF_1_102_o](https://github.com/user-attachments/assets/a46d415c-85a1-4024-987a-94931ad9b282)
 
 ## Gluing Windows
 1. First put on gloves and clean the two 2" titanium window frames and two 1" titanium window frames with ethanol or isopropyl alcohol to get rid of any dirt or grease on the gluing surfaces.
 
-2. Then either place one of the window frames on a flat surface, or mount in an elevated clamp and take out the window to be glued (Edmund Optics... for the 1" windows, Thorlabs... for the 1" viewing, and Edmund Optics... for the detection window)
+2. Then either place one of the window frames on a flat surface, or mount in an elevated clamp. Then take out the window to be glued (Thorlabs WG41050-A for the 1" excitation windows, Edmund Optics #13344 for the 2" detection window, and Edmund Optics #34-601 for the 2" detection window)
 
-3. Practice handling the glass wearing gloves to handle the edges and only touching the glass's surface using lint-free lens paper. Practice lowering the glass into the window frames
+3. Practice handling the glass wearing gloves. Handle the edges and only touch the glass's surface using lint-free lens paper. Practice lowering the glass centered into the window frame.
 
 4. Once you're ready and positioned well, use a cotton-tipped applicator, or other small stick to apply a tiny drop of UV-curing optical glue to the very tip of each of the three window frame prongs. 
 ![9F3B2A22-8A77-400D-AEAE-54FE75A2C71B_1_102_o](https://github.com/user-attachments/assets/5521b968-b731-4c59-b0b1-559ab4c75e7d)
@@ -40,7 +40,7 @@
 
 3. Take the delrin sample chamber and thread the opposite pole of the BAL-TEC magnet into the bottom
 
-4. Thread in the 'MH-1004-1428-316 tube fitting' and make it tight against the chamber. We attach a blocked of tube to seal the hole so we can easily remove the chamber to clean it and change solutions. The hole could be blocked another way, or a tube with a valve can be attached to drain the chamber without removing it.
+4. Thread in the 'MH-1004-1428-316 tube fitting' and make it tight against the chamber. We attached a blocked off tube to seal the hole to allow for easy removal of the chamber for cleaning and sample mounting. The hole could be blocked another way, or alternatively, a tube with a valve can be attached to drain the chamber without removing it.
 ![EC35C389-5CC3-404C-AEA8-77F806F3792B_1_105_c](https://github.com/user-attachments/assets/3bb559e3-7ef4-4191-9215-e98831e2836d)
 
 5. For the windows, first place McMaster 9557k69 O-rings on the 2" titanium window frames and 9557k66 O-ring on the 1" window frame.
