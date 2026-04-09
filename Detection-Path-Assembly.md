@@ -1,13 +1,13 @@
 This section will walk through how to build the detection path hardware, including the linear guides, stage, objective and camera.
 
 # Installing Linear Guides
-The objective is designed in a way that allows it to image through ~35mm of water, but the exact distance from the imaging chamber needs to be fine-tuned, and imaging through a liquid medium with a different refractive index would require also the objective to be moved further or closer to the chamber. The linear guides are sturdy enough to allow the heavy camera and objective to move back and forth smoothly when pushed by a small stage. 
+The objective is designed in a way that allows it to image through ~35mm of water, but the exact distance from the imaging chamber needs to be fine-tuned. Imaging through liquid media with a different refractive indices would require the objective to be moved further or closer to the chamber. The linear guides are sturdy enough to allow the heavy camera and objective to move back and forth smoothly when pushed by a small stage from the back. 
 
 ## Mounting and preparing the clamp and support blocks
-The support block supports and straightens the back edge of the linear guide, and the clamp block adjusts the 
+The support block supports and straightens the back edge of the linear guide, and the clamp block supports the opposite side and allows the pressure on the linear guide bearings to be adjusted with set screws.
 1. Place the support block in the cutout section of the baseplate to the left(if looking from the front of the microscope)
 2. Place the clamp block in the opposite side cutout
-3. Place SHCS M5x22mm *(90348A022)* into all of the vertical holes in the blocks and **tighten them to the baseplate until the screw caps just barely touch the surface of the blocks**
+3. Place SHCS M5x22mm *(90348A022)* into all of the vertical holes in the blocks and **tighten them to the baseplate until the screw caps snug but not tight (until just barely touch the surface of the blocks)**
 4. Also thread in the M5x12mm flat tip set screws into all of the horizontal holes on the clamp block
 5. Place the camera mounting plate upside-down between the two blocks along with another flat piece of metal that can fill the rest of the gap (such as an extra support or clamp block)...
 
