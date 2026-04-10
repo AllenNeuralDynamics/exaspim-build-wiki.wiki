@@ -5,26 +5,29 @@ The objective is designed in a way that allows it to image through ~35mm of wate
 
 ## Mounting and preparing the clamp and support blocks
 The support block supports and straightens the back edge of the linear guide, and the clamp block supports the opposite side and allows the pressure on the linear guide bearings to be adjusted with set screws.
-1. Place the support block in the cutout section of the baseplate to the left(if looking from the front of the microscope)
-2. Place the clamp block in the opposite side cutout
-3. Place SHCS M5x22mm *(90348A022)* into all of the vertical holes in the blocks and **tighten them to the baseplate until the screw caps snug but not tight (until just barely touch the surface of the blocks)**
-4. Also thread in the M5x12mm flat tip set screws into all of the horizontal holes on the clamp block
-5. Place the camera mounting plate upside-down between the two blocks along with another flat piece of metal that can fill the rest of the gap (such as an extra support or clamp block)...
+1. Place the support block in the cutout section of the baseplate to the left (if looking from the front of the microscope)
+2. Using *M5x22mm SHCS*, fasten the support block to the baseplate until the screw caps are **snug but not tight (until just barely touch the surface of the blocks)**
+3. Then, with two people - one person should push the support block as hard as they can into the lateral edge of the baseplate cutout while the second person tightens all of the screws, starting in the middle of the support block and working to the edges.
+4. Next place the clamp block in the opposite baseplate cutout.
+5. Repeat the process from steps 2 and 3 with the clamp block
+6. Also thread in the M5x12mm flat tip set screws halfway into all of the horizontal holes on the clamp block with the tips facing the inside
 
-(have image) (*need to determine a simpler method for pushing the blocks to the edge)
+<img width="1642" height="780" alt="image" src="https://github.com/user-attachments/assets/ecc3f8a3-aea2-4702-9e69-8f979ec24099" />
+<img width="2747" height="1696" alt="image" src="https://github.com/user-attachments/assets/90dfdbd3-6657-4510-bfec-3fb3e3c594bc" />
 
 ## Cleaning and mounting linear guides
 1. The linear guides come with a large amount of shipping oil in the bag that needs to be cleaned off thoroughly, especially in the bearings. You can wipe them off as much as possible and then rinse with ~100% isopropanol until all oil is gone
 2. Put some grease along all of the edges of the linear guides that will be flush with other metal to prevent rusting
-3. Mount one side of the each roller guide to the two sides of the camera mounting plate using SHCS M5x16mm *(90348A021)*. **Tighten the screws until they are barely snug, you will tighten them from the bottom of the baseplate later** *(Need to figure out why we have to tighten them later)*
-
-(have image)
-
+![bd1ef6aa-6767-4ec7-bb4f-d9feab7340eb](https://github.com/user-attachments/assets/b55badf0-b2a6-4ac2-8668-650f36d28580)
+3. While wearing gloves, mount one side of the each roller guide to the two sides of the camera mounting plate using *M5x16mm SHCS* with the V-grove facing outwards. 
+4. Tighten the screws until they are barely snug, and then using two people - one person should press hard on the roller guide into the camera mounting plate while the other person tightens the screws all the way.
+![764ca1b9-803c-46ca-a6ce-9ca58351062f](https://github.com/user-attachments/assets/01f1c99a-4bbc-48c6-bd62-f7577048f8ce)
 5. Apply grease liberally to the v-groove of all the roller guides and assemble them together so the roller cage and bearings are in the middle of both sets. Slide them back and fourth and make sure grease gets to every edge of the guides
-
-(need image)
-
+![a2b45053-1722-4634-a710-969139157e6d](https://github.com/user-attachments/assets/d0527a0c-b66c-4e34-a2ab-4809e438532e)
+![556f8b83-9908-419a-bb43-3bc69ab90a19](https://github.com/user-attachments/assets/61a49248-7bdb-495b-8021-60d7a0ec8b5d)
+![4cf832ec-3aed-4936-a19f-06d481ee94b1](https://github.com/user-attachments/assets/b2a06df6-e447-40de-9502-56e09f3dfe33)
 6. While holding the guides together, lower them into the space between the blocks
+
 7. Firmly push the outer roller guide against the support block, and screw it tightly to the baseplate with SHCS M5x16mm *(90348A021)*
 8. For the roller guide close to the clamp block, screw it until it is just barely snug with the baseplate
 9. Then tighten the set screws in the clamp block using a torque screwdriver until the set screws are all at (*need specific torque)
