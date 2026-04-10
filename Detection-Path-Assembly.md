@@ -11,9 +11,8 @@ The support block supports and straightens the back edge of the linear guide, an
 4. Next place the clamp block in the opposite baseplate cutout.
 5. Repeat the process from steps 2 and 3 with the clamp block
 6. Also thread in the M5x12mm flat tip set screws halfway into all of the horizontal holes on the clamp block with the tips facing the inside
-
 <img width="1642" height="780" alt="image" src="https://github.com/user-attachments/assets/ecc3f8a3-aea2-4702-9e69-8f979ec24099" />
-<img width="2747" height="1696" alt="image" src="https://github.com/user-attachments/assets/90dfdbd3-6657-4510-bfec-3fb3e3c594bc" />
+
 
 ## Cleaning and mounting linear guides
 1. The linear guides come with a large amount of shipping oil in the bag that needs to be cleaned off thoroughly, especially in the bearings. You can wipe them off as much as possible and then rinse with ~100% isopropanol until all oil is gone
@@ -25,24 +24,22 @@ The support block supports and straightens the back edge of the linear guide, an
 5. Apply grease liberally to the v-groove of all the roller guides and assemble them together so the roller cage and bearings are in the middle of both sets. Slide them back and fourth and make sure grease gets to every edge of the guides
 ![a2b45053-1722-4634-a710-969139157e6d](https://github.com/user-attachments/assets/d0527a0c-b66c-4e34-a2ab-4809e438532e)
 ![556f8b83-9908-419a-bb43-3bc69ab90a19](https://github.com/user-attachments/assets/61a49248-7bdb-495b-8021-60d7a0ec8b5d)
-![4cf832ec-3aed-4936-a19f-06d481ee94b1](https://github.com/user-attachments/assets/b2a06df6-e447-40de-9502-56e09f3dfe33)
+![4cf832ec-3aed-4936-a19f-06d481ee94b1](https://github.com/user-attachments/assets/42dc95a0-39a3-464a-b03f-de8da295579f)
 6. While holding the guides together, lower them into the space between the blocks
-
-7. Firmly push the outer roller guide against the support block, and screw it tightly to the baseplate with SHCS M5x16mm *(90348A021)*
+![3fe7cf83-dbcf-4374-a6df-2e362b0f839c](https://github.com/user-attachments/assets/1b7bd0a9-a561-48a9-937e-d4646912a33c)
+7. Firmly push the outer roller guide against the support block, and screw it tightly to the baseplate with *M5x16mm SHCS*
 8. For the roller guide close to the clamp block, screw it until it is just barely snug with the baseplate
 9. Then tighten the set screws in the clamp block using a torque screwdriver until the set screws are all at (*need specific torque)
 10. Tighten the SHCS M5x16mm screws
 
-*(Tighten screws from bottom of baseplate/mounting baseplate?)*
-
 ## Camera Stage
-1. Mount both camera stage mounting blocks using SHCS M6x16mm *(90348A027)*
-2. Place the stage *(ASI LS-50-AMCRL:1)* between the two blocks and push it firmly against the mounting block that has the locating pins before tightening the horizontal SHCS M6x16mm screws to mount the stage to the blocks 
-3. Mount the aluminum connecting rod to both the camera mounting plate and the stage using flat head M6x12mm screws *(91698A647)*, and the small spacer for the stage end. (The connecting rod has thin sections that allow some bending of the rod in case the travel direction of the stage and the linear guides is slightly misaligned)
+1. Mount both camera stage mounting blocks using *M6x16mm SHCS*
+2. Place the stage *(ASI LS-50-AMCRL:1)* between the two blocks and push it firmly against the mounting block that has the locating pins before tightening the horizontal *M6x16mm SHCS* screws to mount the stage to the blocks 
+3. Mount the aluminum connecting rod to both the camera mounting plate and the stage using *M6x12mm flat head screws*, and the small spacer for the stage end. (The connecting rod has thin sections that allow some bending of the rod in case the travel direction of the stage and the linear guides is slightly misaligned)
 
 (need image)
 
-4. Now carefully mount the camera and objective assembly onto the camera mounting plate with SHCS M5x12mm *(90348A019)*
+4. Now carefully mount the camera and objective assembly onto the camera mounting plate with *M5x12mm SHCS*
 
 (need image)
 
