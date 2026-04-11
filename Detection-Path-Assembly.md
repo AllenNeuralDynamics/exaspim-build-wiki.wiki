@@ -12,6 +12,7 @@ The support block supports and straightens the back edge of the linear guide, an
 5. Repeat the process from steps 2 and 3 with the clamp block
 6. Also thread in the M5x12mm flat tip set screws halfway into all of the horizontal holes on the clamp block with the tips facing the inside
 <img width="1642" height="780" alt="image" src="https://github.com/user-attachments/assets/ecc3f8a3-aea2-4702-9e69-8f979ec24099" />
+<img width="1844" height="875" alt="{4933A8C8-B96D-411B-8714-3E40EC3AF32A}" src="https://github.com/user-attachments/assets/3b9a61b5-3c23-48c3-8ca5-26703ff5be50" />
 
 
 ## Cleaning and mounting linear guides
