@@ -31,6 +31,8 @@ The support block supports and straightens the back edge of the linear guide, an
 8. For the roller guide close to the clamp block, screw it until it is just barely snug with the baseplate
 9. Then tighten the set screws in the clamp block using a torque screwdriver until the set screws are all at (*need specific torque)
 10. Tighten the SHCS M5x16mm screws
+<img width="1662" height="450" alt="{13D16F1A-0E2C-4E27-9D9B-B5BECE900423}" src="https://github.com/user-attachments/assets/b7a0827f-6171-4594-8309-b9a8364e4e31" />
+
 
 ## Camera Stage
 1. Mount both camera stage mounting blocks using *M6x16mm SHCS*. The left-side block with the locating pins should be tightened to the baseplate all the way, but the other block should be left loose.
