@@ -12,7 +12,6 @@
 
 ### Building
 * [Tools*]
-* [First steps*]
 * [Baseplate Mounting](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Mounting-the-Baseplate-to-the-Optical-Table)
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
 * [Detection path assembly](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Detection-Path-Assembly)
