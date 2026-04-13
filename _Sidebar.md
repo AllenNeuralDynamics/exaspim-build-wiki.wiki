@@ -18,8 +18,8 @@
 * [Sample chamber](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Sample-Chamber-Assembly)
 * [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
 * [Filter wheel](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Filter-Wheel-Assembly)
-* [Illumination path](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Illumination-Path-Assembly)
-* [Laser combiner](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
+* [Illumination path*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Illumination-Path-Assembly)
+* [Laser combiner*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
 * Final set up
   * [Instrument rack*]
 
