@@ -6,7 +6,7 @@
 
 ### Preparation
 * [Parts list](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Parts-List)
-* [Custom Parts*]
+* [Custom Parts*]()
 * [Electronics and Control*]
 * [Custom Cables*](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
 
