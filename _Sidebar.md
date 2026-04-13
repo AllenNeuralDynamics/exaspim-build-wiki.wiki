@@ -18,8 +18,8 @@
 * [Sample chamber](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Sample-Chamber-Assembly)
 * [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
 * [Filter wheel](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Filter-Wheel-Assembly)
-* Illumination path*
-  * [Early illumination path]
+* **Illumination path**
+  * [Early illumination path*]()
   * [Illumination subassembly*]()
     * [ETL housing swap*](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Swapping-the-ETL-Housing)
     * [Piezo-mounted mirror*](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Piezo%E2%80%90mounted-Mirror-Assembly)
