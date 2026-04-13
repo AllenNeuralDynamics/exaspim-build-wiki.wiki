@@ -34,6 +34,7 @@
 ### Software
 
 ### Acquisition
+* [Imaging Protocol](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Imaging-protocol)
 
 
 
