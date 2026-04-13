@@ -1,0 +1,1 @@
+This section will demonstrate how to replace the stock Optotune ETL housing for the custom housing that allows the ETL to be mounted within the Illumination Subassembly.
