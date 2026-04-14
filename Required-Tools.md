@@ -13,6 +13,14 @@
 * SM2 spanner wrench
 * Adjustable spanner wrench
 
+* Optical adhesive
+* Viscous self-leveling silicone
+* Two-part epoxy
+* Lubricating grease
+* Thermal paste
+* 
+
 * Arbor press
+* Sandpaper
 
 * Lens cloths
