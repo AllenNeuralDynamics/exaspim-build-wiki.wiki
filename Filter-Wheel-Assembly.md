@@ -7,7 +7,7 @@ The bearings at the center of the filter wheel have a very tight fit and need to
 1. To assemble the bearing pressing tool, start by gathering all the materials shown below.
 ![a7455dd3-45e6-4749-a3e4-53f99bcb884d](https://github.com/user-attachments/assets/6198bc12-d2b5-49ca-b5b8-ad0a4fb13182)
 
-<img width="1534" height="770" alt="image" src="https://github.com/user-attachments/assets/a06618d7-bbaa-442e-a1ab-baccef05e89e" />
+<img width="1534" height="600" alt="image" src="https://github.com/user-attachments/assets/a06618d7-bbaa-442e-a1ab-baccef05e89e" />
 
 
 2.
