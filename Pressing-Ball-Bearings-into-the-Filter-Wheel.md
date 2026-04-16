@@ -1,5 +1,3 @@
-This section will discuss how to assemble the filter wheel
-
 ## Pressing Bearings 
 
 The bearings at the center of the filter wheel have a very tight fit and need to be pressed into place very precisely using the assembled bearing press-tool.
@@ -20,10 +18,4 @@ The bearings at the center of the filter wheel have a very tight fit and need to
 
 5. Repeat the tightening process from step 3 until the second ball bearing is pushed all the way up to its flange.
 <img width="800" height="600" alt="6df03bfb-99df-4dba-b9bb-65d74cd1bc94" src="https://github.com/user-attachments/assets/b3680649-6d28-4f3d-abdf-90dc6143db0e" />
-
-## Assembling the Filter Wheel
-![7fae4444-7d88-4079-b367-8431bcdfcaff](https://github.com/user-attachments/assets/d36d38bb-873e-477c-b942-fc672fce8f5f)
-
-
-![35ed56d2-81a2-47d5-88c1-2393513df94b](https://github.com/user-attachments/assets/b7b2bae3-0928-4f32-96a9-42db7a05d865)
 
