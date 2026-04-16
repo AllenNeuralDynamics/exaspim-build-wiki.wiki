@@ -8,10 +8,9 @@ The bearings at the center of the filter wheel have a very tight fit and need to
 ![a7455dd3-45e6-4749-a3e4-53f99bcb884d](https://github.com/user-attachments/assets/6198bc12-d2b5-49ca-b5b8-ad0a4fb13182)
 
 
+2. Stack the pieces as shown below, starting with the *hex head screw (93097A170)*, followed by the *washer (94744A506)*, then the *centering cone* than the *six-slot filter wheel itself, then the *flanged ball bearing (4390N167), then
 
-2.
-
-![b4ebd71c-4c64-4995-9b25-fbfcede5d92d](https://github.com/user-attachments/assets/5a4558bf-f865-41b9-92f4-dd360397c27c)
+<img width="800" height="601" alt="13f72516-6f1a-4362-9cd6-76775d135212" src="https://github.com/user-attachments/assets/a39c30e9-4815-4463-affa-ede546acd16f" />
 
 
 
