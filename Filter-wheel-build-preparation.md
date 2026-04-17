@@ -21,7 +21,7 @@
 
 <b>
 
-#### The filter wheel itself also has a slot for a magnet. This magnet is used by the *magnetic reed sensor* to sense and orient the filter wheel's position
+#### **The filter wheel itself also has a slot for a magnet. This magnet is used by the *magnetic reed sensor* to sense and orient the filter wheel's position**
 
 6. Use applicator to spread a layer of mixed two-part epoxy around the inside circumference of the filter wheel magnet slot as seen below
 7. Then insert a *1/8" thick neodymium magnet (5862K102)* into the slot and push in with a clean end of an applicator.
