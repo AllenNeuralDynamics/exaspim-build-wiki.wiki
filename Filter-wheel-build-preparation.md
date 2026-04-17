@@ -13,11 +13,11 @@ There are a few places in the filter wheel sub-assembly that require magnets to 
 1. The *filter wheel filter loading cover* can be held on magnets. Mix two-part epoxy and then use a small cotton applicator or other small implement to spread a small dab around the insides of the two slots on the back of the *filter wheel filter loading cover*.
 2. Then press the *1/8" thick neodymium magnets (5862K102)* all the way into the slots.
 3. Wipe up any epoxy that might have gotten pushed out from around the magnet
-<img width="385" height="400" alt="0e925131-7707-4195-994d-524c7757caf7" src="https://github.com/user-attachments/assets/8c01819a-e372-4d81-8136-b290b332d543" />
+<img width="289" height="300" alt="0e925131-7707-4195-994d-524c7757caf7" src="https://github.com/user-attachments/assets/8c01819a-e372-4d81-8136-b290b332d543" />
 
 4. Repeat the above process with the corresponding location on the *filter wheel housing*. Use the same two-part epoxy but apply it to the slots on the inside of of the *filter wheel housing*.
 5. Press in the *1/16" thick neodymium magnets (5862K139)* and then clean any out of place epoxy
-<img width="500" height="490" alt="{5FAED1EA-5049-48B3-B09E-50DF8C24281B}" src="https://github.com/user-attachments/assets/a673d1b4-5be2-4de5-9d03-9360b2e351fd" />
+<img width="400" height="392" alt="{5FAED1EA-5049-48B3-B09E-50DF8C24281B}" src="https://github.com/user-attachments/assets/a673d1b4-5be2-4de5-9d03-9360b2e351fd" />
 
 
 The filter wheel itself also has a slot for a magnet. This magnet is used by the *magnetic reed sensor* to sense and orient the filter wheel's position
@@ -26,7 +26,7 @@ The filter wheel itself also has a slot for a magnet. This magnet is used by the
 7. Then insert a *1/8" thick neodymium magnet (5862K102)* into the slot and push in with a clean end of an applicator.
 8. The magnet needs to sit flush with the surface of the filter wheel that faces the *reed sensor*. To accomplish this, put a piece of tape across the surface of the magnet slot, and then flip over the filter wheel and use the applicator to push the magnet against the tape.
 
-<img width="1000" height="890" alt="{D5FD974E-9D6D-4136-BCE1-09304DAD0741}" src="https://github.com/user-attachments/assets/2b1cbcb3-fdb6-41ec-981c-af4f8ecfd3d8" />
+<img width="900" height="800" alt="{D5FD974E-9D6D-4136-BCE1-09304DAD0741}" src="https://github.com/user-attachments/assets/2b1cbcb3-fdb6-41ec-981c-af4f8ecfd3d8" />
 
 9. Let the epoxy holding all the magnets cure overnight.
 
