@@ -13,7 +13,7 @@ The *filter wheel filter loading cover* can be held on with magnets that need to
 <img width="759" height="800" alt="0e925131-7707-4195-994d-524c7757caf7" src="https://github.com/user-attachments/assets/8c01819a-e372-4d81-8136-b290b332d543" />
 
 2. 
-<img width="1541" height="1535" alt="{5FAED1EA-5049-48B3-B09E-50DF8C24281B}" src="https://github.com/user-attachments/assets/a673d1b4-5be2-4de5-9d03-9360b2e351fd" />
+<img width="1000" height="990" alt="{5FAED1EA-5049-48B3-B09E-50DF8C24281B}" src="https://github.com/user-attachments/assets/a673d1b4-5be2-4de5-9d03-9360b2e351fd" />
 
 
 
