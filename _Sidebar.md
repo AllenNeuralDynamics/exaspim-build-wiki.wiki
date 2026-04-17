@@ -22,7 +22,7 @@
 * [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
 * **Filter wheel**
   * [Pressing bearings](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Pressing-Ball-Bearings-into-the-Filter-Wheel)
-  * [Assembling filter wheel]()
+  * [Assembling filter wheel](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-Wheel-Assembly)
 * **Illumination path**
   * [Early illumination path*]()
   * [Illumination subassembly*]()
