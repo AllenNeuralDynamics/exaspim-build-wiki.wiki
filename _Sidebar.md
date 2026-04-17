@@ -1,4 +1,4 @@
-<!--
+
 ### Background
 * [History*]()
 * [Optical Design*]
@@ -7,14 +7,12 @@
 
 ### Preparation
 * [Parts list](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Parts-List)
-* [Custom Parts*]()
-* [Electronics and Control*]
-* [Custom Cables*](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
--->
-### ExA-SPIM Assembly
-* [Parts list](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Parts-List)
+* [Electronic instrumentation summary*]
 * [Tools*](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Required-Tools)
 * [Custom Cables*](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
+
+### ExA-SPIM Mechanical Assembly
+
 * [Baseplate Mounting](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Mounting-the-Baseplate-to-the-Optical-Table)
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
 * [Detection path assembly](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Detection-Path-Assembly)
@@ -22,7 +20,7 @@
 * [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
 * **Filter wheel**
   * [Pressing bearings](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Pressing-Ball-Bearings-into-the-Filter-Wheel)
-  * [Preparation](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-wheel-build-preparation)
+  * [Other Preparation](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-wheel-build-preparation)
   * [Assembling filter wheel](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-Wheel-Assembly)
 * **Illumination path**
   * [Early illumination path*]()
@@ -32,7 +30,7 @@
 * [Laser combiner*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
 * Final set up
   * [Instrument rack*]
-<!--
+
 ### Alignment
 
 * [Laser combiner*]()
@@ -43,7 +41,7 @@
 
 
 ### Software
--->
+
 ### Acquisition
 * [Imaging Protocol](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Imaging-protocol)
 
