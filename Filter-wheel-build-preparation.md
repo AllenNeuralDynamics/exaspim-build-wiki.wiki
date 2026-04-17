@@ -8,7 +8,7 @@
 
 
 ## Gluing Magnets
-There are a few places in the filter wheel sub-assembly that require magnets to be attached.
+#### There are a few places in the filter wheel sub-assembly that require magnets to be attached.
 
 1. The *filter wheel filter loading cover* can be held on magnets. Mix two-part epoxy and then use a small cotton applicator or other small implement to spread a small dab around the insides of the two slots on the back of the *filter wheel filter loading cover*.
 2. Then press the *1/8" thick neodymium magnets (5862K102)* all the way into the slots.
@@ -19,15 +19,17 @@ There are a few places in the filter wheel sub-assembly that require magnets to 
 5. Press in the *1/16" thick neodymium magnets (5862K139)* and then clean any out of place epoxy
 <img width="400" height="392" alt="{5FAED1EA-5049-48B3-B09E-50DF8C24281B}" src="https://github.com/user-attachments/assets/a673d1b4-5be2-4de5-9d03-9360b2e351fd" />
 
+<b>
 
-The filter wheel itself also has a slot for a magnet. This magnet is used by the *magnetic reed sensor* to sense and orient the filter wheel's position
+#### The filter wheel itself also has a slot for a magnet. This magnet is used by the *magnetic reed sensor* to sense and orient the filter wheel's position
 
 6. Use applicator to spread a layer of mixed two-part epoxy around the inside circumference of the filter wheel magnet slot as seen below
 7. Then insert a *1/8" thick neodymium magnet (5862K102)* into the slot and push in with a clean end of an applicator.
 8. The magnet needs to sit flush with the surface of the filter wheel that faces the *reed sensor*. To accomplish this, put a piece of tape across the surface of the magnet slot, and then flip over the filter wheel and use the applicator to push the magnet against the tape.
+9. Let the epoxy holding all the magnets cure overnight.
 
 <img width="900" height="800" alt="{D5FD974E-9D6D-4136-BCE1-09304DAD0741}" src="https://github.com/user-attachments/assets/2b1cbcb3-fdb6-41ec-981c-af4f8ecfd3d8" />
 
-9. Let the epoxy holding all the magnets cure overnight.
+
 
 
