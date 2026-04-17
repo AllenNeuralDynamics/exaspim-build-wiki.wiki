@@ -8,20 +8,21 @@
 
 
 ## Gluing Magnets
-The *filter wheel filter loading cover* can be held on with magnets that need to be glued.
+There are a few places in the filter wheel sub-assembly that require magnets to be attached.
 
-1. 
+1. The *filter wheel filter loading cover* can be held on magnets. Mix a two part epoxy and then use a small cotton applicator or other small implement to spread a small dab around the insides of the two slots on the back of the *filter wheel filter loading cover*.
+2. Then press the *1/8" thick neodymium magnets (5862K102)* all the way into the slots.
+3. Wipe up any epoxy that might have gotten pushed out from around the magnet
 <img width="759" height="800" alt="0e925131-7707-4195-994d-524c7757caf7" src="https://github.com/user-attachments/assets/8c01819a-e372-4d81-8136-b290b332d543" />
 
-2. 
+4. Repeat the above process with the corresponding location on the *filter wheel housing*. Use the same two part epoxy but apply it to the slots on the inside of of the *filter wheel housing*.
+5. Press in the *1/16" thick neodymium magnets (5862K139)* and then clean any out of place epoxy
+6. Let the epoxy holding both sets of magnets cure overnight.
 <img width="1000" height="990" alt="{5FAED1EA-5049-48B3-B09E-50DF8C24281B}" src="https://github.com/user-attachments/assets/a673d1b4-5be2-4de5-9d03-9360b2e351fd" />
 
-3.
 
 
 <img width="600" height="800" alt="a9065118-133f-4f61-8856-0092375e1d11" src="https://github.com/user-attachments/assets/afd20be2-52c3-4d3e-842d-5aee771253f7" />
-
-<img width="600" height="800" alt="e6239e65-930
 
 <img width="600" height="800" alt="e6239e65-930b-47ef-8183-b352a89aa363" src="https://github.com/user-attachments/assets/c0ad49ca-149b-4787-acfb-7fb45daaca1d" />
 
