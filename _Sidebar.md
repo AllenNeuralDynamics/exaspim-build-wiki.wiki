@@ -22,6 +22,7 @@
   * [Pressing bearings](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Pressing-Ball-Bearings-into-the-Filter-Wheel)
   * [Other Preparation](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-wheel-build-preparation)
   * [Assembling filter wheel](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-Wheel-Assembly)
+  * [Building Controller*]()
 * **Illumination path**
   * [Early illumination path*]()
   * [Illumination subassembly*]()
