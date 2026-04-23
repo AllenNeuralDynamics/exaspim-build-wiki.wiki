@@ -15,7 +15,9 @@
 
 * [Baseplate Mounting](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Mounting-the-Baseplate-to-the-Optical-Table)
 * [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
-* [Detection path assembly](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Detection-Path-Assembly)
+* **Detection path assembly**
+  * [Linear guides]()
+  * [Camera stage and objective assembly](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Building-Camera-Stage-and-Detection-Assembly)
 * [Sample chamber](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Sample-Chamber-Assembly)
 * [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
 * **Filter wheel**
