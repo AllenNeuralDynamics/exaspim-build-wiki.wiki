@@ -1,4 +1,3 @@
-## Building Filter Wheel
 1. Before or after gluing the magnet into the filter wheel slot (as shown on the 'other preparation' page), attach both *filter wheel flanges (0329_320-04)* to both sides of the filter wheel using *M2 x 4mm flathead torx screws*.
 <img width="600" height="800" alt="a5650a84-b90a-4244-b35f-a455553fd49c" src="https://github.com/user-attachments/assets/8d695c12-2857-48b8-99fd-62378ed6bc73" />
 
