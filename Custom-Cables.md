@@ -31,6 +31,9 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 
 ## DAQ relay box cabling
+
+<img width="1000" height="2150" alt="{F9CF226E-98FD-4A86-A046-18DCFF6113F0}" src="https://github.com/user-attachments/assets/ae699b21-f3b2-462e-9f61-c4afd0bc4ecd" />
+
 ![1215fc52-d88a-4063-8d2b-f2ed05feea2d](https://github.com/user-attachments/assets/d3efa674-6804-4654-a39b-29a7a0dd8510)
 
 
