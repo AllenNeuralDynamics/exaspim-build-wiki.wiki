@@ -19,6 +19,9 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 ## ICC-4c-500 ETL I/O control cable
 
+<img width="2367" height="1939" alt="{9C93CF53-4B54-4485-93C7-936363A71E63}" src="https://github.com/user-attachments/assets/1c7fbcb3-0d66-425d-96cc-68dd46aff7a3" />
+
+
 ![a5df4c48-58fc-4bef-9979-f11d7cf54703](https://github.com/user-attachments/assets/c4aed1c9-8a7d-4977-ade7-80e279b491e9)
 
 ![a5df4c48-58fc-4bef-9979-f11d7cf54703](https://github.com/user-attachments/assets/1cce75cc-ca41-46ce-9a32-ff0b3df8f4c4)
