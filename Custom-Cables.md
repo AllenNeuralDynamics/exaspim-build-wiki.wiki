@@ -8,6 +8,8 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 ## AOTF external input cable
 
+<img width="1000" height="1188" alt="{0DFA05A2-17D2-4B13-90A4-6B641EAE69EA}" src="https://github.com/user-attachments/assets/89067fe3-1ee5-4b0c-869b-81605f54be0a" />
+
 ![df387f30-99a2-415a-acb2-f60c8fcab102](https://github.com/user-attachments/assets/1e4dc2bf-39e4-4d8f-9f3b-c1bcd3218197)
 
 ![412a05d2-2f2f-4de6-831e-38010a8fc460](https://github.com/user-attachments/assets/1c7b888b-2c3b-490b-b4bd-1fd8552ed2c1)
@@ -19,8 +21,7 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 ## ICC-4c-500 ETL I/O control cable
 
-<img width="2367" height="1939" alt="{9C93CF53-4B54-4485-93C7-936363A71E63}" src="https://github.com/user-attachments/assets/1c7fbcb3-0d66-425d-96cc-68dd46aff7a3" />
-
+<img width="1000" height="819" alt="{9C93CF53-4B54-4485-93C7-936363A71E63}" src="https://github.com/user-attachments/assets/e23e38c6-15d3-475c-afdd-823179dcefd8" />
 
 ![a5df4c48-58fc-4bef-9979-f11d7cf54703](https://github.com/user-attachments/assets/c4aed1c9-8a7d-4977-ade7-80e279b491e9)
 
