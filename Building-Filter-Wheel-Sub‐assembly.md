@@ -10,31 +10,33 @@
 3. Then place a *17.3mm-ID disc spring (94065K52)* on the shaft with the inner edge of the cone facing towards the bearings.
 
 4. Fasten the shaft to the housing using a *1/4-20 SHCS*.
-<img width="1000" height="334" alt="{91BA63C3-2DF3-4008-941D-35C8E2371039}" src="https://github.com/user-attachments/assets/4458f10c-9847-4e4b-b83a-5cfd49ba131b" />
 
-5. Repeat steps 2 and 3 to build the second bearing set.
+5. Also thread two *M6 x 16mm button head screws* into the bottom holes on the side of the housing. These holes exist to allow a vacuum device to be attached if necessary to manage build up of debris from the timing belt. For now just leave plugged with the screws.
+<img width="1000" height="331" alt="{D1993D10-989B-4360-96D2-1C7E5B5F5B86}" src="https://github.com/user-attachments/assets/8ef7e103-1969-4b0d-88a2-5dfbb799acd1" />
 
-6. Then attach it in the second location by placing a *1/4-20 T-slot nut* in the slot at the back of the housing and then fastening the shaft to it using a *1/4-20 SHCS*, leave the screw loose for now, it will be used to adjust the tension of the timing belt later.
+6. Repeat steps 2 and 3 to build the second bearing set.
 
-7. Thread a *M4 x 25mm flat tip set screw* with a *M4 hex nut* on the end into the housing to push against the T-slot nut, but also leave it loose for now.
+7. Then attach it in the second location by placing a *1/4-20 T-slot nut* in the slot at the back of the housing and then fastening the shaft to it using a *1/4-20 SHCS*, leave the screw loose for now, it will be used to adjust the tension of the timing belt later.
+
+8. Thread a *M4 x 25mm flat tip set screw* with a *M4 hex nut* on the end into the housing to push against the T-slot nut, but also leave it loose for now.
 <img width="1000" height="310" alt="{307CBAFF-08B6-4890-B3C5-C45BFC550A26}" src="https://github.com/user-attachments/assets/d0014125-182f-4daf-b0b6-a6e50df0ac82" />
 
-8. 
+9. 
 <img width="1000" height="446" alt="{7D5514EE-468C-4D40-813C-09683C2B3F7A}" src="https://github.com/user-attachments/assets/78d07f40-cbe8-4b63-b9a7-2c4fd06604a1" />
 
-9.
+10.
 <img width="1000" height="457" alt="{A0A789FD-AAD5-42EE-9DB5-4AF79D611F7C}" src="https://github.com/user-attachments/assets/22186535-67a1-42ee-a2c1-65a90a27729d" />
 
-10.
-
 11.
+
+12.
 <img width="1000" height="452" alt="{35823D4E-A3F5-482B-9E16-2EC40A6A513E}" src="https://github.com/user-attachments/assets/f5cf032f-d1a9-4ee3-baaa-0b981610916f" />
 
-12. 
+13. 
 <img width="800" height="671" alt="9565cfaf-ac70-4445-8260-de629dffce34" src="https://github.com/user-attachments/assets/90e7d755-4b0a-4b9d-ad5e-d59ebaed8485" />
 
 
-13.
+14.
 <img width="800" height="599" alt="72eaf759-ca37-4c5a-ba59-330853910583" src="https://github.com/user-attachments/assets/013839d1-2f53-4ebf-83ae-e3ca18cf025a" />
 
 
