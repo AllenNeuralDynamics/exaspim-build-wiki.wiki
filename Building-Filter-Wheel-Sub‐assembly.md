@@ -21,13 +21,14 @@
 8. Thread a *M4 x 25mm flat tip set screw* with a *M4 hex nut* on the end into the housing to push against the T-slot nut, but also leave it loose for now.
 <img width="1000" height="310" alt="{307CBAFF-08B6-4890-B3C5-C45BFC550A26}" src="https://github.com/user-attachments/assets/d0014125-182f-4daf-b0b6-a6e50df0ac82" />
 
-9. 
+9. Insert the *timing belt pulley*, that has already been mounted to the *servo motor shaft*, into the hole at the bottom of the housing. Tighten the body of the *servo motor* to the back of the housing using *M4 x 16mm SHCS*.
 <img width="1000" height="446" alt="{7D5514EE-468C-4D40-813C-09683C2B3F7A}" src="https://github.com/user-attachments/assets/78d07f40-cbe8-4b63-b9a7-2c4fd06604a1" />
 
-10.
+10. For the next step, start by taking the filter wheel, and with the glued magnet facing the back of the housing, partially insert it into the housing, pushing the central bearings around the shaft, but leave it about half way down the shaft, giving the outer flange some clearance out from the edge of the housing. 
+11. Now wrap the timing belt around the motorized pulley and on the inside of the tensioning bearings. Then start to wrap the belt around the filter wheel, once you get part of it around, you can spin the filter wheel to help get the rest on. 
 <img width="1000" height="457" alt="{A0A789FD-AAD5-42EE-9DB5-4AF79D611F7C}" src="https://github.com/user-attachments/assets/22186535-67a1-42ee-a2c1-65a90a27729d" />
 
-11.
+11. You can push the 
 
 12.
 <img width="1000" height="452" alt="{35823D4E-A3F5-482B-9E16-2EC40A6A513E}" src="https://github.com/user-attachments/assets/f5cf032f-d1a9-4ee3-baaa-0b981610916f" />
