@@ -24,20 +24,22 @@
 9. Insert the *timing belt pulley*, that has already been mounted to the *servo motor shaft*, into the hole at the bottom of the housing. Tighten the body of the *servo motor* to the back of the housing using *M4 x 16mm SHCS*.
 <img width="1000" height="446" alt="{7D5514EE-468C-4D40-813C-09683C2B3F7A}" src="https://github.com/user-attachments/assets/78d07f40-cbe8-4b63-b9a7-2c4fd06604a1" />
 
-10. For the next step, start by taking the filter wheel, and with the glued magnet facing the back of the housing, partially insert it into the housing, pushing the central bearings around the shaft, but leave it about half way down the shaft, giving the outer flange some clearance out from the edge of the housing. 
-11. Now wrap the timing belt around the motorized pulley and on the inside of the tensioning bearings. Then start to wrap the belt around the filter wheel, once you get part of it around, you can spin the filter wheel to help get the rest on. 
+10. Place a *20mm DIA shim washer* around the *filter wheel housing shaft*
+
+11. Then, for the next step, start by taking the filter wheel, and with the glued magnet facing the back of the housing, partially insert it into the housing, pushing the central bearings around the shaft, but leave it about half way down the shaft, giving the outer flange some clearance out from the edge of the housing. 
+12. Now wrap the timing belt around the motorized pulley and on the inside of the tensioning bearings. Then start to wrap the belt around the filter wheel, once you get part of it around, you can spin the filter wheel to help get the rest on. 
 <img width="1000" height="457" alt="{A0A789FD-AAD5-42EE-9DB5-4AF79D611F7C}" src="https://github.com/user-attachments/assets/22186535-67a1-42ee-a2c1-65a90a27729d" />
 
-11. You can push the 
+13. You can push the filter wheel all the way down now and secure by inserting a *1/4-20 x 1" SHCS* from the back of the housing and threading it into a *1/4-20 x 7/16" narrow base weld nut*. Line the weld nut up so that it slots between the two 
 
-12.
+14.
 <img width="1000" height="452" alt="{35823D4E-A3F5-482B-9E16-2EC40A6A513E}" src="https://github.com/user-attachments/assets/f5cf032f-d1a9-4ee3-baaa-0b981610916f" />
 
-13. 
+15. 
 <img width="800" height="671" alt="9565cfaf-ac70-4445-8260-de629dffce34" src="https://github.com/user-attachments/assets/90e7d755-4b0a-4b9d-ad5e-d59ebaed8485" />
 
 
-14.
+16.
 <img width="800" height="599" alt="72eaf759-ca37-4c5a-ba59-330853910583" src="https://github.com/user-attachments/assets/013839d1-2f53-4ebf-83ae-e3ca18cf025a" />
 
 
