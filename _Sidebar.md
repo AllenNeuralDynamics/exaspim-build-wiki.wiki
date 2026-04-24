@@ -1,6 +1,6 @@
 
 ### Background
-* [History*]()
+* [History*]
 * [Optical Design*]
   * [Excitation*]
   * [Detection*]
@@ -38,11 +38,11 @@
 
 ### Alignment
 
-* [Laser combiner*]()
-* [Illumination path*]()
-* [Illumination subassembly*]()
-* [Detection path*]()
-* [Final alignment and troubleshooting*]()
+* [Laser combiner*]
+* [Illumination path*]
+* [Illumination subassembly*]
+* [Detection path*]
+* [Final alignment and troubleshooting*]
 
 
 ### Software
