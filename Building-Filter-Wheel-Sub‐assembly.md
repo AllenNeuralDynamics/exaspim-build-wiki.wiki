@@ -30,12 +30,13 @@
 12. Now wrap the timing belt around the motorized pulley and on the inside of the tensioning bearings. Then start to wrap the belt around the filter wheel, once you get part of it around, you can spin the filter wheel to help get the rest on. 
 <img width="1000" height="457" alt="{A0A789FD-AAD5-42EE-9DB5-4AF79D611F7C}" src="https://github.com/user-attachments/assets/22186535-67a1-42ee-a2c1-65a90a27729d" />
 
-13. You can push the filter wheel all the way down now and secure by inserting a *1/4-20 x 1" SHCS* from the back of the housing and threading it into a *1/4-20 x 7/16" narrow base weld nut*. Line the weld nut up so that it slots between the two 
+13. You can push the filter wheel all the way down now and secure it by inserting a *1/4-20 x 1" SHCS* from the back of the housing and threading it into a *1/4-20 x 7/16" narrow base weld nut*. Tighten the screw, but don't give it too much torque as that could compress the ball bearings.
 
-14.
-<img width="1000" height="452" alt="{35823D4E-A3F5-482B-9E16-2EC40A6A513E}" src="https://github.com/user-attachments/assets/f5cf032f-d1a9-4ee3-baaa-0b981610916f" />
+14. Insert a *14-20 x 1/8" hollow-lock set screw* into the front of the weld nut and tighten it all the way against the tip of the screw from the previous step.
+<img width="1000" height="451" alt="{B10F64EA-6F49-4F21-8B33-4986C6E1AAC0}" src="https://github.com/user-attachments/assets/47982949-57f5-44e5-84a9-1529b6bf7a04" />
 
-15. 
+
+15. Place the *filter loading cover* into its slot at the back of the housing. It can be secured with **, or it can be left with just the magnets holding it for easy removal later.
 <img width="800" height="671" alt="9565cfaf-ac70-4445-8260-de629dffce34" src="https://github.com/user-attachments/assets/90e7d755-4b0a-4b9d-ad5e-d59ebaed8485" />
 
 
