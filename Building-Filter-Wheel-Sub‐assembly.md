@@ -3,8 +3,6 @@
 1.  Fasten the *filter wheel housing*, and the *filter wheel brace* to the *filter wheel baseplate* using *M5x12mm SHCS*.
 <img width="600" height="600" alt="{5BF13A53-226C-487D-B4AF-2C3C8BA65599}" src="https://github.com/user-attachments/assets/092a63e9-8918-490a-9df8-9f98f991f8ca" />
 
-
-
 2. The timing belt that drives the filter wheel is tensioned by two bearing sets. To construct this segment, start by placing two *17mm x 26mm x 5mm ball bearings (4668K265)* on the *adjustable idler pulley shaft (0329_320-05)*
 
 3. Then place a *17.3mm-ID disc spring (94065K52)* on the shaft with the inner edge of the cone facing towards the bearings.
@@ -36,13 +34,19 @@
 <img width="1000" height="451" alt="{B10F64EA-6F49-4F21-8B33-4986C6E1AAC0}" src="https://github.com/user-attachments/assets/47982949-57f5-44e5-84a9-1529b6bf7a04" />
 
 
-15. Place the *filter loading cover* into its slot at the back of the housing. It can be secured with **, or it can be left with just the magnets holding it for easy removal later.
+15. Place the *filter loading cover* into its slot at the back of the housing. It can be secured with *M3 x 6mm button head screws*, or it can be left with just the magnets holding it for easy removal later.
 <img width="800" height="671" alt="9565cfaf-ac70-4445-8260-de629dffce34" src="https://github.com/user-attachments/assets/90e7d755-4b0a-4b9d-ad5e-d59ebaed8485" />
 
 
-16.
+16. Finally, take the *filter wheel cover* and secure it to the front of the housing using *M3 x 6mm button head screws*.
 <img width="800" height="599" alt="72eaf759-ca37-4c5a-ba59-330853910583" src="https://github.com/user-attachments/assets/013839d1-2f53-4ebf-83ae-e3ca18cf025a" />
 
+## Mounting filter wheel sub-assembly onto the baseplate.
 
+1. Start by threading the *vibration damping mounts* into the baseplate holes. The two *20A-Durometer mounts (20125K72)* go in the more central holes second from the left, and the *7A-Durometer mounts (20125K52)* go in the rest of the holes
+
+2. Place a washer on each of the mounts
+
+3. Then place the filter wheel sub-assembly ontop of the mounts and secure with *8-32 x 1/2" button head screws*.
 
 
