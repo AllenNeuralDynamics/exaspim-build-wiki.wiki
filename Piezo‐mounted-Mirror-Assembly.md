@@ -3,8 +3,6 @@ This section will demonstrate how to assemble the mirror that is mounted to the 
 ## Assembly
 1. Start by gathering all the necessary parts and tools:
 
-<img width="600" height="800" alt="f4584cd8-f519-4af1-8c5b-415f326a2f74" src="https://github.com/user-attachments/assets/180feeaa-501a-4f6e-8bef-424aa98a62cd" />
-
 ![5be62750-56df-4f9a-bc81-f15665635abc](https://github.com/user-attachments/assets/154f6f48-ef42-4c2d-9559-25c51e68918e)
 
 2. Tighten a *1/2" x 1/4" rectangular washer* to the mount using a *M3 x 4mm pan head screw*
