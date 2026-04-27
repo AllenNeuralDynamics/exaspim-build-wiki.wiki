@@ -29,6 +29,14 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 ![34bb9fc9-977d-4086-9507-178026b22eee](https://github.com/user-attachments/assets/d5494421-12a8-4513-adc4-a52d3bc7bfae)
 
+## Camera fan power cable
+<img width="800" height="600" alt="f41eaaaf-f88d-4173-8a18-94d23b30b172" src="https://github.com/user-attachments/assets/5d1c02f4-4130-467a-adfe-ce5ac08ad85b" />
+
+<img width="800" height="600" alt="189330f5-4b33-457a-8b75-5a6a5c9d7f2f" src="https://github.com/user-attachments/assets/1a61cd6e-2468-4e6a-94af-9e794c382971" />
+
+<img width="800" height="600" alt="4cab7421-e277-4a7d-b43b-1e0a70afa729" src="https://github.com/user-attachments/assets/4cf028de-4979-4044-8347-ccae55bd89d7" />
+
+
 
 ## DAQ relay box cabling
 
