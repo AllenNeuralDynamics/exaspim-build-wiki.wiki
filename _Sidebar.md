@@ -12,8 +12,8 @@
 
 ### ExA-SPIM Mechanical Assembly
 
-* [Baseplate Mounting](wiki/Mounting-the-Baseplate-to-the-Optical-Table)
-* [Setting dowel pins](wiki/Setting-dowel-pins)
+* [Baseplate Mounting](/Mounting-the-Baseplate-to-the-Optical-Table)
+* [Setting dowel pins](/Setting-dowel-pins)
 * **Detection path assembly**
   * [Linear guides](wiki/Building-Linear-Guides)
   * [Camera stage and objective assembly](wiki/Building-Camera-Stage-and-Detection-Assembly)
