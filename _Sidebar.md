@@ -15,24 +15,24 @@
 * [Baseplate Mounting](wiki/Mounting-the-Baseplate-to-the-Optical-Table)
 * [Setting dowel pins](wiki/Setting-dowel-pins)
 * **Detection path assembly**
-  * [Linear guides](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Building-Linear-Guides)
-  * [Camera stage and objective assembly](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Building-Camera-Stage-and-Detection-Assembly)
-  * [Camera fan](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Camera-Fan-Replacement)
-* [Sample chamber](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Sample-Chamber-Assembly)
-* [Stages](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Stage-Assembly)
+  * [Linear guides](wiki/Building-Linear-Guides)
+  * [Camera stage and objective assembly](wiki/Building-Camera-Stage-and-Detection-Assembly)
+  * [Camera fan](wiki/Camera-Fan-Replacement)
+* [Sample chamber](wiki/Sample-Chamber-Assembly)
+* [Stages](wiki/Stage-Assembly)
 * **Filter wheel**
-  * [Pressing bearings](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Pressing-Ball-Bearings-into-the-Filter-Wheel)
-  * [Other Preparation](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-wheel-build-preparation)
-  * [Assembling filter wheel](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-Wheel-Assembly)
-  * [Building filter wheel sub-assembly](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Building-Filter-Wheel-Sub%E2%80%90assembly)
-  * [Building Controller](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Filter-Wheel-Controller-Electronics)
+  * [Pressing bearings](wiki/Pressing-Ball-Bearings-into-the-Filter-Wheel)
+  * [Other Preparation](wiki/Filter-wheel-build-preparation)
+  * [Assembling filter wheel](wiki/Filter-Wheel-Assembly)
+  * [Building filter wheel sub-assembly](wiki/Building-Filter-Wheel-Sub%E2%80%90assembly)
+  * [Building Controller](wiki/Filter-Wheel-Controller-Electronics)
 * **Illumination path**
   * [Early illumination path*]()
   * [Illumination subassembly*]()
-    * [ETL housing swap](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Swapping-the-ETL-Housing)
-    * [Piezo-mounted mirror](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Piezo%E2%80%90mounted-Mirror-Assembly)
+    * [ETL housing swap](wiki/Swapping-the-ETL-Housing)
+    * [Piezo-mounted mirror](wiki/Piezo%E2%80%90mounted-Mirror-Assembly)
 <!--
-* [Laser combiner*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
+* [Laser combiner*]wiki/Combiner-Assembly)
 * Final set up
   * [Instrument rack*]
 
@@ -48,7 +48,7 @@
 ### Software
 -->
 ### Acquisition
-* [Imaging Protocol](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Imaging-protocol)
+* [Imaging Protocol](wiki/Imaging-protocol)
 
 
 
