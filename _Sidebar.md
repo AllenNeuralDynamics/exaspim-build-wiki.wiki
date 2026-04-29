@@ -6,8 +6,8 @@
   * [Detection*]
 -->
 ### Preparation
-* [Parts list](wiki/Parts-List)
-* [Tools*](wiki/Required-Tools)
+* [Parts list](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Parts-List)
+* [Tools*](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Required-Tools)
 * [Custom Cables*](wiki/Custom-Cables)
 
 ### ExA-SPIM Mechanical Assembly
