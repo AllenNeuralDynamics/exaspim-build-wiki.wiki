@@ -30,8 +30,8 @@
 * **Illumination path**
   * [Early illumination path*]()
   * [Illumination subassembly*]()
-    * [ETL housing swap*](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Swapping-the-ETL-Housing)
-    * [Piezo-mounted mirror*](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Piezo%E2%80%90mounted-Mirror-Assembly)
+    * [ETL housing swap](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Swapping-the-ETL-Housing)
+    * [Piezo-mounted mirror](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Piezo%E2%80%90mounted-Mirror-Assembly)
 * [Laser combiner*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
 * Final set up
   * [Instrument rack*]
