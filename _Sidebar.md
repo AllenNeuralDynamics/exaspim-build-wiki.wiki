@@ -19,7 +19,7 @@
   * [Camera stage and objective assembly](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Building-Camera-Stage-and-Detection-Assembly)
   * [Camera fan](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Camera-Fan-Replacement)
 * [Sample chamber](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Sample-Chamber-Assembly)
-* [Stages](wiki/Stage-Assembly)
+* [Stages](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Stage-Assembly)
 * **Filter wheel**
   * [Pressing bearings](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Pressing-Ball-Bearings-into-the-Filter-Wheel)
   * [Other Preparation](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Filter-wheel-build-preparation)
