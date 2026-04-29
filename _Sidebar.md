@@ -1,10 +1,10 @@
-
+<!--
 ### Background
 * [History*]
 * [Optical Design*]
   * [Excitation*]
   * [Detection*]
-
+-->
 ### Preparation
 * [Parts list](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Parts-List)
 * [Electronic instrumentation summary*]
@@ -35,7 +35,7 @@
 * [Laser combiner*](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Combiner-Assembly)
 * Final set up
   * [Instrument rack*]
-
+<!--
 ### Alignment
 
 * [Laser combiner*]
@@ -46,7 +46,7 @@
 
 
 ### Software
-
+-->
 ### Acquisition
 * [Imaging Protocol](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Imaging-protocol)
 
