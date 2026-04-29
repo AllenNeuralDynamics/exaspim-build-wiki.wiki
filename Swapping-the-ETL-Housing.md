@@ -21,13 +21,13 @@ This section will demonstrate how to replace the stock Optotune ETL housing for 
 <img width="400" height="300" alt="3134d7a8-0ca6-4cd1-9d00-20755a820f17" src="https://github.com/user-attachments/assets/21a9ed96-02ad-4681-9246-d6587d1c9ebd" />
 
 7. Carefully lower the ETL into the new housing starting by weaving the cable into the housing hole and then lowering the rest the the ETL, keeping it centered and making sure the cable doesn't get creased or torn.
-<img width="800" height="600" alt="c11a6cd2-330b-4c74-b860-d6633a124171" src="https://github.com/user-attachments/assets/bec33e49-f6bb-4d07-8966-d7cef6bd51eb" />
+<img width="400" height="300" alt="c11a6cd2-330b-4c74-b860-d6633a124171" src="https://github.com/user-attachments/assets/bec33e49-f6bb-4d07-8966-d7cef6bd51eb" />
 
 8. Add the set screws taken from the old housing into the new housing. Then tighten them to secure the ETL in place.
-<img width="800" height="600" alt="9ec844ad-c37a-4f99-a9de-44cfd3decb6d" src="https://github.com/user-attachments/assets/8e447664-487c-43bd-a7b0-5fd5d22b4737" />
+<img width="400" height="300" alt="9ec844ad-c37a-4f99-a9de-44cfd3decb6d" src="https://github.com/user-attachments/assets/8e447664-487c-43bd-a7b0-5fd5d22b4737" />
 
 9. Insert the cable back into the connector clasp with the wire side of the tip facing up and then push the clasp back down.
-<img width="800" height="600" alt="19bb1d6c-2177-4470-8276-fab5d37f3273" src="https://github.com/user-attachments/assets/a2869321-6ced-40c4-a72a-d62a70a413b4" />
+<img width="400" height="300" alt="19bb1d6c-2177-4470-8276-fab5d37f3273" src="https://github.com/user-attachments/assets/a2869321-6ced-40c4-a72a-d62a70a413b4" />
 
 10. Reattach the bottom panel with same *M2 screws* from the old housing.
 11. Slide the top panel down over the electronics, making sure the cable stays clear of the edges of the panels. Then tighten it down with the *torx screws*. Make sure the orientation of the panels is such that the ETL Hirose connector is facing away from the side of the ETL that has the mounting holes.
