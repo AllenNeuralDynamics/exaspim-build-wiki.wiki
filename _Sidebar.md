@@ -7,14 +7,13 @@
 -->
 ### Preparation
 * [Parts list](wiki/Parts-List)
-* [Electronic instrumentation summary*]
-* [Tools*](/Required-Tools)
-* [Custom Cables*](/Custom-Cables)
+* [Tools*](wiki/Required-Tools)
+* [Custom Cables*](wiki/Custom-Cables)
 
 ### ExA-SPIM Mechanical Assembly
 
-* [Baseplate Mounting](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Mounting-the-Baseplate-to-the-Optical-Table)
-* [Setting dowel pins](https://github.com/KaelinWulf/ExA-SPIM_2.0_Documentation/wiki/Setting-dowel-pins)
+* [Baseplate Mounting](wiki/Mounting-the-Baseplate-to-the-Optical-Table)
+* [Setting dowel pins](wiki/Setting-dowel-pins)
 * **Detection path assembly**
   * [Linear guides](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Building-Linear-Guides)
   * [Camera stage and objective assembly](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Building-Camera-Stage-and-Detection-Assembly)
