@@ -8,8 +8,8 @@
 ### Preparation
 * [Parts list](wiki/Parts-List)
 * [Electronic instrumentation summary*]
-* [Tools*](https://github.com/KaelinWulf/ExA-SPIM_Beta_Documentation/wiki/Required-Tools)
-* [Custom Cables*](https://github.com/KaelinWulf/Documentation-Test/wiki/Custom-Cables)
+* [Tools*](/Required-Tools)
+* [Custom Cables*](/Custom-Cables)
 
 ### ExA-SPIM Mechanical Assembly
 
