@@ -8,7 +8,10 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 ## AOTF external input cable
 
-<img width="1000" height="1188" alt="{0DFA05A2-17D2-4B13-90A4-6B641EAE69EA}" src="https://github.com/user-attachments/assets/89067fe3-1ee5-4b0c-869b-81605f54be0a" />
+<img width="500" height="599" alt="{0DFA05A2-17D2-4B13-90A4-6B641EAE69EA}" src="https://github.com/user-attachments/assets/89067fe3-1ee5-4b0c-869b-81605f54be0a" />
+
+<img width="441" height="179" alt="image" src="https://github.com/user-attachments/assets/9e33c5f7-75a2-4f81-b870-0da687c3a62d" />
+
 
 ![df387f30-99a2-415a-acb2-f60c8fcab102](https://github.com/user-attachments/assets/1e4dc2bf-39e4-4d8f-9f3b-c1bcd3218197)
 
