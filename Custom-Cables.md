@@ -8,15 +8,24 @@ This section will describe how to solder and/or assemble the custom cables requi
 
 ## AOTF external input cable
 
+This is the connection table for the AOTF driver external controls.
 <img width="500" height="599" alt="{0DFA05A2-17D2-4B13-90A4-6B641EAE69EA}" src="https://github.com/user-attachments/assets/89067fe3-1ee5-4b0c-869b-81605f54be0a" />
 
+This is a pinout diagram for DB25 cables that that AOTF external input cable uses.
 <img width="441" height="179" alt="image" src="https://github.com/user-attachments/assets/9e33c5f7-75a2-4f81-b870-0da687c3a62d" />
 
+Using a *DSC-25FM-KIT from DigiKey (part number: 4771-DSC-25FM-KIT-ND)*, or other DB25 solder or screw pin terminal kit, you want to connect three BNC cables to three of the input connections.
 
+1. Start by clipping the screw pin terminals off all the BNCs using wire cutters, then strip off about 1.5 cm of the insulation from the bare ends.
+2. Place the terminals through the connector kit's rubber ring, and then place sized segments of heat shrink insulation around all of the leads.
+3. Solder the grounds to positions 14, 15, and 16. And solder the signal wires to positions 10, 11, and 12.
 ![df387f30-99a2-415a-acb2-f60c8fcab102](https://github.com/user-attachments/assets/1e4dc2bf-39e4-4d8f-9f3b-c1bcd3218197)
 
+4. Using a heat gun, shrink the insulation around the exposed wire.
+5. Label all the cables with their corresponding positions (line 1, 2, or 3)
 ![412a05d2-2f2f-4de6-831e-38010a8fc460](https://github.com/user-attachments/assets/1c7b888b-2c3b-490b-b4bd-1fd8552ed2c1)
 
+6. Assemble the rest of the DB25 kit around the connector.
 ![91e50c26-ad65-4690-8f9d-7db4d8165621](https://github.com/user-attachments/assets/520c0ed4-1e3c-4dc2-9d99-42de88452070)
 
 ## Vieworks VP-151MC camera I/O control cable
