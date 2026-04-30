@@ -5,7 +5,7 @@ This section will discuss how to construct the X, Y, Z, and rotation stage assem
 
 2. Then place the base of the triangular support in the square cutout on the left side of the breadboard such that the stage is facing towards the center axis of the breadboard. Screw in four *1/4-20 SHCS* with washers but **don't tighten all the way**.
 
-3. Push the support base so that it is tightly against the front and lateral edge of the cutout, then tighten down with four *1/4-20 SHCS* with washers. [?]
+3. Push the support base so that it is tightly against the front and lateral edge of the cutout, then tighten down with four *1/4-20 SHCS* with washers. 
 
 ![a8052199-7109-4a1d-bea2-fa6c79f34e51](https://github.com/user-attachments/assets/313c3435-4619-4520-ab41-a82275dfdbc7)
 
