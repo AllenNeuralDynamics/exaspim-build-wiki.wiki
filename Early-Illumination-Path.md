@@ -22,5 +22,8 @@
 
 ## Right Side Illumination
 
+1. Repeat the same process as the left side, with the only differences being that the first mirror is mounted to the *Holding block (0329_220-01 right)* using *ER1.5 cage rods*, and the *connection plates* that hold the beam expander , and the *adapter plate (0329_220-5 right)* are slightly different and mount to the regular hole pattern on the right.
+
+
 
 
