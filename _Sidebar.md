@@ -28,7 +28,7 @@
   * [Building Controller](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Filter-Wheel-Controller-Electronics)
 * **Illumination path**
   * [Early illumination path*]()
-  * [Illumination subassembly*]()
+  * [Illumination subassembly*](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Illumination-Sub%E2%80%90assemblies)
     * [ETL housing swap](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Swapping-the-ETL-Housing)
     * [Piezo-mounted mirror](https://github.com/AllenNeuralDynamics/exaspim-build-wiki/wiki/Piezo%E2%80%90mounted-Mirror-Assembly)
 <!--
