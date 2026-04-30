@@ -18,9 +18,10 @@
 * Two-part epoxy
 * Lubricating grease
 * Thermal paste
-* 
 
 * Arbor press
 * Sandpaper
 
 * Lens cloths
+
+* Soldering supplies (solder gun, heat gun, solder, heat shrink insulation, wire cutters, wire strippers)
